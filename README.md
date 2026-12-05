@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Adesola
-- 👀 I’m interested in Renewable energy systems, smart grids, power systems and AI/ML
+- 👀 I’m interested in renewable energy systems, smart grids, power systems and AI/ML
 - 🌱 I'm currently learning and researching more in these fields
 - 📫 Email: adesolaadebowale34@gmail.com
 
