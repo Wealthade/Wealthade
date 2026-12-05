@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @Adesola
-- 👀 I’m interested in Data analytics,Machine learning and AI
-- 🌱 I’m currently learning more on this fields
+- 👋 Hi, I’m Adesola
+- 👀 I’m interested in Renewable energy systems, smart grids, power systems and AI/ML
+- 🌱 I'm currently learning and researching more in these fields
 - 📫 Email: adesolaadebowale34@gmail.com
 
 <!---
